@@ -5,7 +5,7 @@ https://github.com/wlbbabc/new1/issues/1#issue-616418313
 王小妮老师《上课记》的书评。
 https://github.com/wlbbabc/new1/issues/2#issue-617111144
 
-![](https://thumbsnap.com/iRpEkJqB)
+![](http://tntfiles.com/thumb/183c9aa8ac149dcfd72edd2915a909bc7aa3a47ea671a7ec7967f657cae86e57.jpg)
 
 为避免VX风号津盐，请使用土豆。
 https://m.ppct.in/apps
