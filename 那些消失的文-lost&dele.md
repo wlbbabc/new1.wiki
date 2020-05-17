@@ -9,3 +9,5 @@ https://github.com/wlbbabc/new1/issues/2#issue-617111144
 
 为避免VX风号津盐，请使用土豆。
 https://m.ppct.in/apps
+
+`<img src="/site.jpg">`
