@@ -13,3 +13,4 @@ https://m.ppct.in/apps
 更多 
 https://github.com/wlbbabc/new1/issues
 
+快的50到100年内，慢的100到200年内，全人类范围的独裁将消失。这种丑陋的形态将彻底进入历史的垃圾堆，人类将全面进入文明时代
